@@ -1,0 +1,364 @@
+
+/* PROJECT PAGE */
+
+.project-page {
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 7%;
+}
+
+
+/* BACK BUTTON */
+
+.back-button {
+    padding-top: 35px;
+    font-size: 14px;
+    color: #651D32;
+}
+
+.back-button a:hover {
+    text-decoration: underline;
+}
+
+
+/* PROJECT INTRODUCTION */
+
+.project-intro {
+    text-align: center;
+    padding: 70px 0 50px;
+}
+
+.project-intro h1 {
+    font-family: 'Lora', serif;
+    font-size: 60px;
+    font-weight: 400;
+    color: #651D32;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.project-intro p {
+    font-size: 16px;
+    color: #625952;
+}
+
+.project-intro .section-label {
+    color: #927441;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+
+/* MAIN PROJECT IMAGE */
+
+.project-hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* PROJECT SECTIONS */
+
+.project-section {
+    padding: 35px 0;
+}
+
+.project-section h2 {
+    font-family: 'Lora', serif;
+    font-size: 35px;
+    color: #651D32;
+    margin-bottom: 20px;
+}
+
+.project-section p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+    max-width: 900px;
+}
+
+.project-section img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.project-section .section-label {
+    color: #927441;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+
+/* PROJECT DETAILS */
+
+.project-details {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    border-top: 1px solid #B99A60;
+    border-bottom: 1px solid #B99A60;
+    padding: 30px 0;
+    margin-top: 30px;
+}
+
+.detail-item h3 {
+    font-size: 18px;
+    color: #651D32;
+    margin-bottom: 8px;
+}
+
+.detail-item p {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+
+/* IMAGE GALLERY */
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+    align-items: start;
+}
+
+.project-gallery img {
+    width: 100%;
+    height: 400px !important;
+    object-fit: contain;
+    background-color: white;
+}
+
+/* .project-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+} */
+/* project-gallery img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: #FFFFFF;
+    display: block;
+} 
+
+.project-gallery figure {
+    margin: 0;
+}
+
+.project-gallery figcaption {
+    color: #651D32;
+    font-size: 14px;
+    padding-top: 12px;
+}
+
+
+/* COLOUR PALETTE */
+
+.colour-palette {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.colour-box {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 15px;
+}
+
+.burgundy {
+    background-color: #651D32;
+}
+
+.blush {
+    background-color: #EBC9C4;
+}
+
+.gold {
+    background-color: #B99A60;
+}
+
+.colour-item h3 {
+    color: #651D32;
+    font-size: 18px;
+}
+
+.colour-item p {
+    font-size: 13px;
+}
+
+
+/* PDF BUTTON */
+
+.pdf-section {
+    background-color: #EFE5D5;
+    padding: 55px 25px;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.pdf-section h2 {
+    color: #651D32;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.pdf-button {
+    display: inline-block;
+    background-color: #651D32;
+    color: #FFFFFF;
+    padding: 14px 30px;
+    font-size: 14px;
+}
+
+.pdf-button:hover {
+    background-color: #461324;
+}
+
+
+/* PROJECT NAVIGATION */
+
+.project-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 35px 0 60px;
+    border-top: 1px solid #B99A60;
+}
+
+.project-navigation a {
+    color: #651D32;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.project-navigation a:hover {
+    text-decoration: underline;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .project-page {
+        padding: 0 6%;
+    }
+
+    .project-intro {
+        padding: 45px 0 30px;
+    }
+
+    .project-intro h1 {
+        font-size: 36px;
+    }
+
+    .project-intro p {
+        font-size: 14px;
+    }
+
+    .project-section {
+        padding: 30px 0;
+    }
+
+    .project-section h2 {
+        font-size: 28px;
+    }
+
+    .project-section p {
+        font-size: 13px;
+    }
+
+    .project-details {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-gallery {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .colour-palette {
+        gap: 12px;
+    }
+
+    .colour-box {
+        height: 100px;
+    }
+
+    .colour-item h3 {
+        font-size: 14px;
+    }
+
+    .pdf-section h2 {
+        font-size: 25px;
+    }
+
+    .project-navigation a {
+        font-size: 12px;
+    }
+
+}
+
+.project-page img {max-width:100%;}
+.project-hero img {max-height:760px; object-fit:contain; background:#EFE5D5;}
+.project-section img {max-height:850px; object-fit:contain;}
+.project-section .section-label, .project-intro .section-label {font-weight:600;}
+.project-gallery figure {min-width:0;}
+.asset-placeholder {display:flex;align-items:center;justify-content:center;text-align:center;min-height:160px;padding:25px;background:#EFE5D5;border:1px dashed #B99A60;color:#651D32;font-size:13px;overflow-wrap:anywhere;}
+.project-image .asset-placeholder {height:100%;}
+
+/* MOODBOARD IMAGE SIZE */
+
+.moodboard-gallery {
+    grid-template-columns: 1fr;
+}
+
+.moodboard-gallery img {
+    width: 100% !important;
+    height: 600px !important;
+    max-height: none;
+    object-fit: contain;
+}
+/* VENETOS IMAGE SIZE */
+
+.venetos-project .project-gallery img {
+    width: 100%;
+    height: 400px !important;
+    object-fit: contain;
+    background-color: white;
+}
+
+/* MOODBOARD IMAGE SIZE */
+
+.venetos-project .large-image {
+    grid-template-columns: 1fr;
+}
+
+.venetos-project .large-image img {
+    max-width: 100%;
+    height: auto !important;
+   
+}
+
+
+
+.project-hero img {
+    max-height: 760px;
+    object-fit: contain;
+    background: #EFE5D5;
+}
+.project-page img {
+    max-width: 100%;
+}
+.project-hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
